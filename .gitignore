@@ -109,10 +109,8 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .env.prod
 .env.dev
-.env.staging
 .venv
 # env/
 venv/
@@ -147,3 +145,5 @@ cython_debug/
 .DS_Store
 
 *.dump
+config.bat
+node_modules
